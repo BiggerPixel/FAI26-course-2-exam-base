@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "title": "Example assignment",
+  "language": "sv",
+  "setup": {
+    "requiredPaths": ["src/"]
+  },
+  "documents": [
+    { "path": "assignment/ASSIGNMENT.md", "description": "The assignment text" }
+  ],
+  "levels": [
+    { "id": "A", "name": "Klar", "description": "Bara det som krävs för godkänt.", "includes": ["A"] },
+    { "id": "B", "name": "Bra", "description": "Det som krävs och lite till.", "includes": ["A", "B"] },
+    { "id": "C", "name": "Utmaning", "description": "Allt, plus extra utmaningar.", "includes": ["A", "B", "C"] }
+  ],
+  "steps": [
+    {
+      "id": "01",
+      "title": "Kom igång med projektet",
+      "file": "assignment/steps/01-setup.md",
+      "level": "A",
+      "documents": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Reference material: look at it, never submit it
+reference/*
+!reference/README.md
+
+# Local secrets and settings
+.env
+.env.*
+*.local.*
+
+# System and editor files
+.DS_Store
+Thumbs.db
+node_modules/

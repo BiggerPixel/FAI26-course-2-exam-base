@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assignment manifest",
+  "description": "assignment/manifest.json: the only link between the generic tutor layer and one assignment.",
+  "type": "object",
+  "required": ["schemaVersion", "title", "language", "levels", "steps"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "language": {
+      "type": "string",
+      "description": "Language the tutor uses with the student, e.g. \"sv\".",
+      "minLength": 2
+    },
+    "setup": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "requiredPaths": {
+          "type": "array",
+          "description": "Paths that must exist before the student starts. Checked by get-started.",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "description": "Assignment documents. Steps reference them by path.",
+      "items": {
+        "type": "object",
+        "required": ["path", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "path": { "type": "string" },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "levels": {
+      "type": "array",
+      "description": "Ambition levels the student can choose, lowest first.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "includes"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string", "description": "Shown to the student." },
+          "description": { "type": "string", "description": "One sentence, shown to the student." },
+          "includes": {
+            "type": "array",
+            "description": "Step levels that belong to this level.",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "description": "Steps in the order the student does them.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "file", "level"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "file": { "type": "string", "description": "Path to the step file, e.g. assignment/steps/01-setup.md." },
+          "level": { "type": "string", "description": "The lowest level id that includes this step." },
+          "documents": {
+            "type": "array",
+            "description": "Paths from `documents` that the tutor reads for this step.",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
