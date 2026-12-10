@@ -23,6 +23,8 @@ Pixel downloads these from the course server into `assignment/`. Read them inste
 
 If these files are missing, call `get_project_files` and write them.
 
+Before you download the prototype, ask the student, with your tool for asking the user questions if you have one: "Får jag ladda ner gruppens prototyp från kursens server och packa upp den i mappen reference/prototype?" Options: "Ja" and "Nej". Download only after "Ja".
+
 ## If the course tutor tools are missing
 
 If `start_session` is not available, or it fails with a key error, follow the skill `setup` in `.agents/skills/setup/SKILL.md`.
