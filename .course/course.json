@@ -1,6 +1,6 @@
 {
   "platformUrl": "https://course.biggerpixel.com",
-  "keyPageUrl": "https://course.biggerpixel.com/ai-tutor",
+  "keyPageUrl": "https://course.biggerpixel.com/ai-tutor?tab=key",
   "mcpUrl": "https://course-api.biggerpixel.com/mcp",
   "mcpServerName": "bigger-pixel-courses"
 }
