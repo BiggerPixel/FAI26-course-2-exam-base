@@ -17,4 +17,4 @@ If the server does not answer, tell the student that the AI tutor is not reachab
 
 ## Language
 
-Answer the student in Swedish, in short, simple sentences. Keep code, file names and technical terms as they are.
+Write every message to the student in Swedish, also short status lines, in short, simple sentences. Keep code, file names and technical terms as they are. The student is a beginner: never mention internal names such as MCP, tool names or error codes.

@@ -4,11 +4,25 @@ Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börj
 
 ## Kom igång
 
-1. Öppna mappen med projektet i T3 Code.
-2. Starta en ny tråd.
-3. Skriv: **setup**
+Det tar ungefär 10 minuter. AI-tutorn guidar dig genom allt, ett steg i taget.
 
-Tutorn kopplar projektet till kursen. Du loggar in på kursplattformen och skapar en personlig nyckel. Sedan svarar du på två frågor. Till sist visar tutorn hur du börjar.
+**Det här behöver du:**
+
+- T3 Code, inloggat med din AI-tjänst (till exempel Claude eller ChatGPT).
+- VS Code med tillägget **Live Server**.
+- Ditt konto på kursplattformen.
+
+**Gör så här:**
+
+1. Lägg till projektet i T3 Code.
+2. Klicka på skölden under textrutan. Välj **Full access**.
+3. Skriv: **Hjälp mig komma igång med projektet!**
+
+> **Är Full access okej?** Ja. AI-tutorn behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Du behöver det bara under setup. Sedan byter du tillbaka till **Auto**, och tutorn påminner dig.
+
+Under setup skapar du en personlig nyckel på kursplattformen. Du klistrar in nyckeln i en ruta som T3 Code visar. Klistra aldrig in nyckeln i chatten. Sedan svarar du på två frågor, gör din första sida och lägger in gruppens prototyp.
+
+**Om du fastnar:** Skriv till tutorn vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
 
 Kursen sparar när du använder tutorns verktyg, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
 
@@ -16,7 +30,7 @@ Kursen sparar när du använder tutorns verktyg, till exempel när du ber om en 
 
 | Du skriver | Tutorn |
 |---|---|
-| setup | Kopplar projektet till kursen. Gör det en gång. |
+| Hjälp mig komma igång med projektet! | Kopplar projektet till kursen. Gör det en gång. |
 | vad gör jag nu? | Förklarar nästa steg i små delar. |
 | har jag gjort rätt? | Kontrollerar din kod för steget och ger max 3 tips. |
 | det funkar inte | Hjälper dig att hitta felet med frågor. |
@@ -29,7 +43,7 @@ Kursen sparar när du använder tutorns verktyg, till exempel när du ber om en 
 |---|---|
 | `src/` | **Din kod.** Här skriver du allt. |
 | `assignment/` | Uppgiften och stegen. Du ändrar inget här. |
-| `reference/` | Material som du tittar på, till exempel en prototyp. Det kommer inte med i git. |
+| `reference/` | Gruppens prototyp. Tutorn lägger den här. Du ändrar inget här, och det kommer inte med i git. |
 | `.course/` | Din progress. Tutorn uppdaterar den. |
 
 ## Spara din AI-budget
