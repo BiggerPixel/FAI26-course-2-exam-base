@@ -1,57 +1,78 @@
-# Projektet
+# Ditt projekt
 
-Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga **Pixel**, kursens AI, i det här repot. Den hjälper dig att förstå och tar dig ett steg i taget. **Du skriver koden själv.**
+Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga **Pixel**, kursens AI, här i projektet. Pixel hjälper dig att förstå och visar nästa steg. **Du skriver koden själv.**
 
 ## Kom igång
 
-Pixel guidar dig genom allt, ett steg i taget.
-
 **Det här behöver du:**
 
-- T3 Code, inloggat med din AI-tjänst (till exempel Claude eller ChatGPT).
-- VS Code med tillägget **Live Server**.
+- T3 Code. Logga in med din AI-tjänst, till exempel Claude eller ChatGPT.
+- VS Code med tillägget **Live Server**. Med Live Server ser du din sida i webbläsaren.
 - Ditt konto på kursplattformen.
+- Ett konto på GitHub.
 
 **Gör så här:**
 
-1. Lägg till projektet i T3 Code.
-2. Klicka på skölden under textrutan. Välj **Full access**.
-3. Kopiera texten nedanför, klistra in den i T3 Code och skicka den:
+1. Öppna sidan **Pixel** på kursplattformen.
+2. Klicka på **Koppla GitHub**. Kursplattformen skapar ett privat repo åt dig på GitHub. Repot är ditt. Läraren får tillgång till det.
+3. Kopiera adressen till ditt repo.
+4. Öppna T3 Code. Lägg till ett nytt projekt från en Git-adress och klistra in adressen.
+5. Klicka på skölden under textrutan.
+6. Välj **Full access**.
+7. Kopiera den här texten:
 
-   ```
+   ```plaintext
    Hjälp mig komma igång med projektet!
    ```
 
-> **Är Full access okej?** Ja. Pixel behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Det gäller bara den tråden. En ny tråd startar alltid i det vanliga läget igen.
+8. Klistra in texten i textrutan i T3 Code.
+9. Skicka meddelandet.
 
-Under setup skapar du en personlig nyckel på kursplattformen. Du klistrar in nyckeln i en ruta som T3 Code visar. Klistra aldrig in nyckeln i chatten. Sedan svarar du på två frågor, gör din första sida och lägger in gruppens prototyp.
+Pixel svarar och guidar dig vidare.
+
+Har du redan ditt repo i T3 Code? Börja på steg 5.
+
+> **Är Full access okej?** Ja. Med Full access får Pixel ändra inställningar för projektet. Pixel behöver det för att koppla sig till projektet. Det är rätt sätt i den här kursen. Full access gäller bara i tråden (chatten) där du väljer det. En ny tråd startar alltid i det vanliga läget igen.
+
+**Sedan guidar Pixel dig genom fyra saker:**
+
+1. Du kopplar Pixel till ditt projekt. Du skapar en personlig nyckel på sidan **Pixel** på kursplattformen. Du klistrar in nyckeln i rutan som T3 Code visar. **Klistra aldrig in nyckeln i chatten.**
+2. Du svarar på några frågor om ditt projekt.
+3. Du gör din första sida.
+4. Pixel hämtar gruppens plan, dokumenten för din app och gruppens prototyp från kursplattformen.
+
+Pixel kanske ber dig starta en ny tråd under tiden. Det är normalt. Gör som Pixel säger.
+
+När Pixel sparar ditt arbete skickas det också till ditt repo på GitHub. Läraren ser det där.
 
 **Om du fastnar:** Skriv till Pixel vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
 
-Kursen sparar när du använder verktygen i Pixel, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
+**Vad sparar kursen?** Kursen sparar när du använder Pixel, till exempel när du ber om en ledtråd. Kursen sparar **inte** vad du skriver i chatten.
 
-## Vad du kan säga till Pixel
+## Vad du kan skriva till Pixel
 
-| Du skriver | Pixel |
+| Du skriver | Pixel gör det här |
 |---|---|
-| Hjälp mig komma igång med projektet! | Kopplar projektet till kursen. Gör det en gång. |
-| vad gör jag nu? | Förklarar nästa steg i små delar. |
-| har jag gjort rätt? | Kontrollerar din kod för steget och ger max 3 tips. |
-| det funkar inte | Hjälper dig att hitta felet med frågor. |
-| förklara … | Förklarar ett begrepp eller din egen kod. |
-| förhör mig | Ställer frågor om din kod. Bra träning inför samtalet med läraren. |
+| Hjälp mig komma igång med projektet! | Kopplar sig till ditt projekt. Oftast behöver du bara göra det en gång. |
+| Vad gör jag nu? | Förklarar nästa steg i små delar. |
+| Har jag gjort rätt? | Kontrollerar din kod för steget och ger max 3 tips. |
+| Det funkar inte | Ställer frågor som hjälper dig att hitta felet. |
+| Förklara … | Förklarar ett begrepp eller din egen kod. |
+| Förhör mig | Ställer frågor om din kod. Det är bra träning inför samtalet med läraren. |
 
-## Mapparna
+## Var du lägger dina filer
 
-| Mapp | Vad den innehåller |
-|---|---|
-| Projektmappen | **Din kod.** Här lägger du `index.html` och dina andra filer. |
-| `assignment/` | Uppgiften och stegen. Du ändrar inget här. |
-| `reference/` | Gruppens prototyp. Pixel lägger den här. Du ändrar inget här, och det kommer inte med i git. |
-| `.course/` | Din progress. Pixel uppdaterar den. |
+Lägg `index.html` och dina andra filer direkt i projektmappen.
 
-## Spara din AI-budget
+Projektet har också tre mappar som Pixel använder:
 
-- Välj en **mellanstor modell** med **låg eller medel** effort. Använd aldrig den högsta nivån för det här projektet.
-- Starta en **ny tråd** för varje nytt steg.
+- `assignment`: uppgiften och stegen. Pixel hämtar dem. Ändra inget här.
+- `reference`: gruppens prototyp. Pixel hämtar den hit. Titta på prototypen, men kopiera aldrig kod härifrån. Mappen kommer inte med till GitHub.
+- `.course`: här sparar Pixel hur långt du har kommit. Ändra inget här.
+
+## Spara på din AI-budget
+
+- Välj en **mellanstor modell**.
+- Välj **låg** eller **medel** effort. Effort är hur mycket modellen tänker innan den svarar. Välj aldrig den högsta nivån i det här projektet.
+- Starta en **ny tråd** för varje nytt steg. En lång tråd kostar mer.
 - Ställ en fråga i taget.
