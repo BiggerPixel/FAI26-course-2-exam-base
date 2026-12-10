@@ -3,7 +3,7 @@
   "title": "Example assignment",
   "language": "sv",
   "setup": {
-    "requiredPaths": ["src/"]
+    "requiredPaths": ["index.html"]
   },
   "documents": [
     { "path": "assignment/ASSIGNMENT.md", "description": "The assignment text" }

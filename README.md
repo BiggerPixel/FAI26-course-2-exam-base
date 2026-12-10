@@ -1,10 +1,10 @@
 # Projektet
 
-Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga **Bigger Pixel AI**, kursens AI, i det här repot. Den hjälper dig att förstå och tar dig ett steg i taget. **Du skriver koden själv.**
+Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga **Pixel**, kursens AI, i det här repot. Den hjälper dig att förstå och tar dig ett steg i taget. **Du skriver koden själv.**
 
 ## Kom igång
 
-Bigger Pixel AI guidar dig genom allt, ett steg i taget.
+Pixel guidar dig genom allt, ett steg i taget.
 
 **Det här behöver du:**
 
@@ -22,17 +22,17 @@ Bigger Pixel AI guidar dig genom allt, ett steg i taget.
    Hjälp mig komma igång med projektet!
    ```
 
-> **Är Full access okej?** Ja. Bigger Pixel AI behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Det gäller bara den tråden. En ny tråd startar alltid i det vanliga läget igen.
+> **Är Full access okej?** Ja. Pixel behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Det gäller bara den tråden. En ny tråd startar alltid i det vanliga läget igen.
 
 Under setup skapar du en personlig nyckel på kursplattformen. Du klistrar in nyckeln i en ruta som T3 Code visar. Klistra aldrig in nyckeln i chatten. Sedan svarar du på två frågor, gör din första sida och lägger in gruppens prototyp.
 
-**Om du fastnar:** Skriv till Bigger Pixel AI vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
+**Om du fastnar:** Skriv till Pixel vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
 
-Kursen sparar när du använder verktygen i Bigger Pixel AI, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
+Kursen sparar när du använder verktygen i Pixel, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
 
-## Vad du kan säga till Bigger Pixel AI
+## Vad du kan säga till Pixel
 
-| Du skriver | Bigger Pixel AI |
+| Du skriver | Pixel |
 |---|---|
 | Hjälp mig komma igång med projektet! | Kopplar projektet till kursen. Gör det en gång. |
 | vad gör jag nu? | Förklarar nästa steg i små delar. |
@@ -45,10 +45,10 @@ Kursen sparar när du använder verktygen i Bigger Pixel AI, till exempel när d
 
 | Mapp | Vad den innehåller |
 |---|---|
-| `src/` | **Din kod.** Här skriver du allt. |
+| Projektmappen | **Din kod.** Här lägger du `index.html` och dina andra filer. |
 | `assignment/` | Uppgiften och stegen. Du ändrar inget här. |
-| `reference/` | Gruppens prototyp. Bigger Pixel AI lägger den här. Du ändrar inget här, och det kommer inte med i git. |
-| `.course/` | Din progress. Bigger Pixel AI uppdaterar den. |
+| `reference/` | Gruppens prototyp. Pixel lägger den här. Du ändrar inget här, och det kommer inte med i git. |
+| `.course/` | Din progress. Pixel uppdaterar den. |
 
 ## Spara din AI-budget
 

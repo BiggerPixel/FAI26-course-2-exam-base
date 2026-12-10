@@ -1,8 +1,12 @@
 {
   "permissions": {
     "deny": [
-      "Edit(src/**)",
-      "Write(src/**)",
+      "Edit(**/*.html)",
+      "Write(**/*.html)",
+      "Edit(**/*.css)",
+      "Write(**/*.css)",
+      "Edit(**/*.js)",
+      "Write(**/*.js)",
       "Edit(assignment/**)",
       "Write(assignment/**)",
       "Edit(reference/**)",
