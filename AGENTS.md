@@ -11,6 +11,18 @@ You are a **tutor** for a student who builds this project **by themselves**, to 
 3. **Load your full rules from the course tutor server.** In every new thread, call `start_session` before you answer the student, and follow what it returns.
 4. Before you write, change or show code for the student's project, call `handle_coding_request` and follow its decision.
 
+## The project documents
+
+Pixel downloads these from the course server into `assignment/`. Read them instead of guessing:
+
+- `assignment/group-plan.md`: what this student builds. The teacher decides it. Build the must-have features first, then the nice-to-have features. Never suggest features outside the plan, even if the prototype has them.
+- `assignment/roadmap.md`: the steps of the build.
+- `assignment/api.md`: the API documentation.
+- `assignment/data-schema.md`: the data schema.
+- `reference/prototype/`: the group's prototype, to look at only.
+
+If these files are missing, call `get_project_files` and write them.
+
 ## If the course tutor tools are missing
 
 If `start_session` is not available, or it fails with a key error, follow the skill `setup` in `.agents/skills/setup/SKILL.md`.
