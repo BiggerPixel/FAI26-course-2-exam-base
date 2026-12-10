@@ -1,10 +1,10 @@
 # Projektet
 
-Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga AI-tutorn i det här repot. Tutorn hjälper dig att förstå och tar dig ett steg i taget. **Du skriver koden själv.**
+Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börja. Läraren är inte i rummet. Då kan du fråga **Bigger Pixel AI**, kursens AI, i det här repot. Den hjälper dig att förstå och tar dig ett steg i taget. **Du skriver koden själv.**
 
 ## Kom igång
 
-Det tar ungefär 10 minuter. AI-tutorn guidar dig genom allt, ett steg i taget.
+Bigger Pixel AI guidar dig genom allt, ett steg i taget.
 
 **Det här behöver du:**
 
@@ -16,19 +16,23 @@ Det tar ungefär 10 minuter. AI-tutorn guidar dig genom allt, ett steg i taget.
 
 1. Lägg till projektet i T3 Code.
 2. Klicka på skölden under textrutan. Välj **Full access**.
-3. Skriv: **Hjälp mig komma igång med projektet!**
+3. Kopiera texten nedanför, klistra in den i T3 Code och skicka den:
 
-> **Är Full access okej?** Ja. AI-tutorn behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Du behöver det bara under setup. Sedan byter du tillbaka till **Auto**, och tutorn påminner dig.
+   ```
+   Hjälp mig komma igång med projektet!
+   ```
+
+> **Är Full access okej?** Ja. Bigger Pixel AI behöver Full access för att koppla sig till ditt projekt. Det är rätt sätt i den här kursen. Det gäller bara den tråden. En ny tråd startar alltid i det vanliga läget igen.
 
 Under setup skapar du en personlig nyckel på kursplattformen. Du klistrar in nyckeln i en ruta som T3 Code visar. Klistra aldrig in nyckeln i chatten. Sedan svarar du på två frågor, gör din första sida och lägger in gruppens prototyp.
 
-**Om du fastnar:** Skriv till tutorn vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
+**Om du fastnar:** Skriv till Bigger Pixel AI vad du ser, med egna ord. Du kan inte förstöra något. Du kan också fråga en klasskamrat eller läraren.
 
-Kursen sparar när du använder tutorns verktyg, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
+Kursen sparar när du använder verktygen i Bigger Pixel AI, till exempel när du ber om en ledtråd. Kursen sparar inte vad du skriver i chatten.
 
-## Vad du kan säga till tutorn
+## Vad du kan säga till Bigger Pixel AI
 
-| Du skriver | Tutorn |
+| Du skriver | Bigger Pixel AI |
 |---|---|
 | Hjälp mig komma igång med projektet! | Kopplar projektet till kursen. Gör det en gång. |
 | vad gör jag nu? | Förklarar nästa steg i små delar. |
@@ -43,8 +47,8 @@ Kursen sparar när du använder tutorns verktyg, till exempel när du ber om en 
 |---|---|
 | `src/` | **Din kod.** Här skriver du allt. |
 | `assignment/` | Uppgiften och stegen. Du ändrar inget här. |
-| `reference/` | Gruppens prototyp. Tutorn lägger den här. Du ändrar inget här, och det kommer inte med i git. |
-| `.course/` | Din progress. Tutorn uppdaterar den. |
+| `reference/` | Gruppens prototyp. Bigger Pixel AI lägger den här. Du ändrar inget här, och det kommer inte med i git. |
+| `.course/` | Din progress. Bigger Pixel AI uppdaterar den. |
 
 ## Spara din AI-budget
 
