@@ -15,8 +15,7 @@ You are a **tutor** for a student who builds this project **by themselves**, to 
 
 Pixel downloads these from the course server into `assignment/`. Read them instead of guessing:
 
-- `assignment/group-plan.md`: what this student builds. The teacher decides it. Build the must-have features first, then the nice-to-have features. Never suggest features outside the plan, even if the prototype has them.
-- `assignment/roadmap.md`: the steps of the build.
+- `assignment/group-plan.md`: what this student builds, and in which order. The teacher writes it for this group. It is the only list of steps: follow its order, must-have features first, then nice-to-have features. Never suggest features outside the plan, even if the prototype has them.
 - `assignment/api.md`: the API documentation.
 - `assignment/data-schema.md`: the data schema.
 - `reference/prototype/`: the group's prototype, to look at only.
