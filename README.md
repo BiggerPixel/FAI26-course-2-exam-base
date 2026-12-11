@@ -17,16 +17,17 @@ Föreställ dig att du sitter med ett nytt projekt och inte vet var du ska börj
 2. Klicka på **Koppla GitHub**. Kursplattformen skapar ett privat repo åt dig på GitHub. Repot är ditt. Läraren får tillgång till det.
 3. Kopiera adressen till ditt repo.
 4. Öppna T3 Code. Lägg till ett nytt projekt från en Git-adress och klistra in adressen.
-5. Klicka på skölden under textrutan.
-6. Välj **Full access**.
-7. Kopiera den här texten:
+5. Klicka på knappen med modellens namn, till höger under textrutan.
+6. Öppna **Permissions** längst ner till höger i menyn.
+7. Välj **Full access**. Nu står det **Full access** under textrutan.
+8. Kopiera den här texten:
 
    ```plaintext
    Hjälp mig komma igång med projektet!
    ```
 
-8. Klistra in texten i textrutan i T3 Code.
-9. Skicka meddelandet.
+9. Klistra in texten i textrutan i T3 Code.
+10. Skicka meddelandet.
 
 Pixel svarar och guidar dig vidare.
 
