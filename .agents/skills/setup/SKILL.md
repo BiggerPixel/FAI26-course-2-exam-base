@@ -38,9 +38,9 @@ Read `.course/course.json` silently. It has `keyPageUrl`, `mcpUrl` and `mcpServe
 If you have a tool called `start_session` from the course tutor server, call it.
 
 - If it works, the connection is done. Go to step 6.
-- If it fails with "API-nyckeln är spärrad", "har gått ut" or "är ogiltig", tell the student: "Din nyckel fungerar inte längre. Det är vanligt och lätt att fixa. Vi skapar en ny." Continue with step 2.
+- If it fails with "API-nyckeln är spärrad", "har gått ut" or "är ogiltig", tell the student: "Din nyckel fungerar inte längre. Det är vanligt och lätt att fixa. Vi skapar en ny." Show it in the same message as step 2.
 
-Otherwise, start with this welcome (adapt the words, keep the content). Show it in the same message as the question in step 2:
+Otherwise, start with this welcome (adapt the words, keep the content). Show it in the same message as step 2:
 
 > Hej och välkommen! 👋 Jag är **Pixel**, kursens AI. Jag hjälper dig att komma igång med projektet, ett steg i taget.
 >
@@ -53,29 +53,36 @@ Otherwise, start with this welcome (adapt the words, keep the content). Show it 
 >
 > Du kan inte förstöra något här. Om något är oklart, fråga mig när som helst.
 
-## 2. Check the permission mode
+## 2. Full access, always first
 
 You need the T3 Code tools `request_secret` and `t3_mcp_server_update`. Some tools load late: try once before you decide they are missing. If they are missing, tell the student: "Jag hittar inte verktygen i T3 Code som jag behöver. Kontakta läraren och visa det här meddelandet." Stop.
 
-T3 Code only lets an agent connect a server when the thread is in the **Full access** mode. The mode can change while the thread runs, so the student does not need a new thread. A new thread always starts in the normal mode again, so the student never needs to switch back.
+T3 Code only lets an agent connect a server when the thread is in the **Full access** mode. A new mode only takes effect when the student sends a new message. So **always** show the Full access guide first, also if the student may already have Full access. Never ask the student which mode they have. The mode can change while the thread runs, so the student does not need a new thread. A new thread always starts in the normal mode again, so the student never needs to switch back.
 
-Ask the student, with your tool for asking the user questions if you have one: "Vilket behörighetsläge står det under textrutan, bredvid skölden?" Options: "Full access" and "Något annat (till exempel Auto)".
+Show the guide like this:
 
-If the answer is not Full access, or `t3_mcp_server_update` later fails with `capability_denied`, tell the student:
+1. Read `.agents/skills/setup/full-access-guide.html`. It is a finished animation where Pixel shows the clicks. Never change it, shorten it or make your own version.
+2. Call `html_render` with `html`: the file's content, exactly as it is, `title`: `Så byter du till Full access`, `height`: `350`. Pass `html`, never `path`: `path` only works in Full access. If `html_render` is not available, skip this.
+3. Tell the student (the animation shows above this text):
 
 > För att koppla mig till ditt projekt behöver T3 Code läget **Full access**. Det betyder att jag får ändra inställningar för det här projektet. Det är rätt sätt i den här kursen. Det gäller bara den här tråden.
 >
 > ### Nästa steg
 >
-> 1. Klicka på skölden under textrutan.
-> 2. Välj **Full access**.
-> 3. Skriv det här till mig:
+> Står det redan **Full access** under textrutan? Gå då direkt till steg 4.
+>
+> 1. Klicka på knappen med modellens namn, till höger under textrutan.
+> 2. Öppna **Permissions** längst ner till höger i menyn.
+> 3. Välj **Full access**.
+> 4. Skriv det här till mig:
 >
 > ```
 > klar
 > ```
 
-Then wait. When the student answers, continue where you stopped. A `secretRef` you already have still works: do not ask for the key again.
+Then stop and wait. When the student answers, continue with step 3.
+
+If a T3 Code tool later fails with `capability_denied`, the mode is still not Full access. Say: "Det verkar som att läget inte är **Full access** än. Vi testar igen." Then show the guide again in the same way. When the student answers, retry the call that failed. A `secretRef` you already have still works: do not ask for the key again.
 
 ## 3. Find this project in T3 Code
 
@@ -120,7 +127,7 @@ Call `t3_mcp_server_update`:
   - `url`: `mcpUrl` from `.course/course.json`
   - `headers`: `{ "Authorization": { "secretRef": "<the secretRef from step 4>", "prefix": "Bearer " } }`
 
-If it fails with `capability_denied`, follow step 2. If it fails in another way, tell the student in simple words that the connection did not work, and to contact the teacher with a screenshot. Stop.
+If it fails with `capability_denied`, follow the last part of step 2. If it fails in another way, tell the student in simple words that the connection did not work, and to contact the teacher with a screenshot. Stop.
 
 Then try to call `start_session`.
 
