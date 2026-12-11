@@ -64,7 +64,8 @@ Show the guide like this:
 1. Call `html_render` with exactly these values. The script is a finished animation on the course site, where Pixel shows the clicks. Do not read it, change it or make your own version. If `html_render` is not available, skip this.
    - `title`: `Så byter du till Full access`
    - `height`: `350`
-   - `html`: `<script src="https://course.biggerpixel.com/pixel/full-access-guide.js" onerror="document.body.textContent='Animationen kunde inte laddas. Följ stegen nedan.'"></script>`
+   - `html`: `<img id="still" alt="" style="display:none;max-width:100%;max-height:330px;margin:0 auto" src="https://raw.githubusercontent.com/BiggerPixel/FAI26-course-2-exam-base/main/.agents/skills/setup/full-access-still.jpg"><script src="https://course.biggerpixel.com/pixel/full-access-guide.js" onerror="still.style.display='block'"></script>`
+   - If the animation cannot load, the frame shows a still picture of the Full access setting instead.
 2. Tell the student (the animation shows above this text):
 
 > För att koppla mig till ditt projekt behöver T3 Code läget **Full access**. Det betyder att jag får ändra inställningar för det här projektet. Det är rätt sätt i den här kursen. Det gäller bara den här tråden.
