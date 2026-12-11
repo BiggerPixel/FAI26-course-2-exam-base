@@ -61,9 +61,11 @@ T3 Code only lets an agent connect a server when the thread is in the **Full acc
 
 Show the guide like this:
 
-1. Read `.agents/skills/setup/full-access-guide.html`. It is a finished animation where Pixel shows the clicks. Never change it, shorten it or make your own version.
-2. Call `html_render` with `html`: the file's content, exactly as it is, `title`: `Så byter du till Full access`, `height`: `350`. Pass `html`, never `path`: `path` only works in Full access. If `html_render` is not available, skip this.
-3. Tell the student (the animation shows above this text):
+1. Call `html_render` with exactly these values. The script is a finished animation on the course site, where Pixel shows the clicks. Do not read it, change it or make your own version. If `html_render` is not available, skip this.
+   - `title`: `Så byter du till Full access`
+   - `height`: `350`
+   - `html`: `<script src="https://course.biggerpixel.com/pixel/full-access-guide.js" onerror="document.body.textContent='Animationen kunde inte laddas. Följ stegen nedan.'"></script>`
+2. Tell the student (the animation shows above this text):
 
 > För att koppla mig till ditt projekt behöver T3 Code läget **Full access**. Det betyder att jag får ändra inställningar för det här projektet. Det är rätt sätt i den här kursen. Det gäller bara den här tråden.
 >
