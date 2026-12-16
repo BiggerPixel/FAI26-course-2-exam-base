@@ -60,6 +60,7 @@ När Pixel sparar ditt arbete skickas det också till ditt repo på GitHub. Lär
 | Det funkar inte | Ställer frågor som hjälper dig att hitta felet. |
 | Förklara … | Förklarar ett begrepp eller din egen kod. |
 | Förhör mig | Ställer frågor om din kod. Det är bra träning inför samtalet med läraren. |
+| Varför är Pixel så långsam? | Mäter vad som tar tid i dina senaste trådar och skriver en rapport som du kan skicka till läraren. |
 
 ## Var du lägger dina filer
 
